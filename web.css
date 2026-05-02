@@ -1,0 +1,123 @@
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+/* HEADER UTAMA */
+.header {
+    background: #520808;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+    font-size: 20px;
+}
+
+/* CONTAINER */
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* SECTION BOX (Soal & Jawaban) */
+.box {
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* HEADER DALAM BOX */
+.box-header {
+    padding: 10px;
+    font-weight: bold;
+    color: white;
+    font-size: 18px;
+}
+
+/* KHUSUS SOAL */
+.soal .box-header {
+    background: #ab1818;
+}
+
+.soal .box-content {
+    background: #fff1f1;
+}
+
+/* KHUSUS JAWABAN */
+.jawaban .box-header {
+    background: #da0707;
+}
+
+.jawaban .box-content {
+    background: #fff1f1;
+}
+
+/* ISI BOX */
+.box-content {
+    padding: 15px;
+}
+
+/* FORM */
+h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    padding: 0 20px 20px;
+}
+
+td {
+    padding: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.btn {
+    background: #eb8181;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #860808;
+    transform: scale(1.05);
+}
+
+/* KHUSUS FORM */
+.form-box .box-header {
+    background: #d66565;
+}
+
+/* PERBAIKI TEKS JAWABAN & SOAL */
+.box-content p {
+    line-height: 1.6;     /* jarak antar baris */
+    margin: 10px 0;       /* jarak atas bawah */
+    text-align: justify;  /* rata kiri kanan */
+    font-size: 15px;
+    color: #333;
+}
+
+/* Tambahin padding biar lebih lega */
+.box-content {
+    padding: 20px; /* sebelumnya 15px → ini bikin lebih luas */
+}
+

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Laporan Praktikum</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Laporan Praktikum</h1>
+    </div>
+
+    <!-- SOAL -->
+    <div class="box soal">
+        <div class="box-header">Soal</div>
+        <div class="box-content">
+            <p>1. Apa yang dimaksud dengan tag pada html? </p>
+            <p>2. Apa itu pembuka dan penutup tag? Apakah hal tersebut terdapat pada semua jenis tag? </p>
+            <p>3. Apa yang dimaksud dengan element? </p>
+            <p>4. Apa yang dimaksud dengan tagname, attribute dan content pada element? </p>
+            <p>5. Apakah elemen dapat ditumpuk? Apa yang terjadi bila demikian? </p>
+            <p>6. Apa yang dimaksud dengan anchor? </p>
+            <p>7. Bagaimana caranya anchor dapat berfungsi, baik dari sisi pendefinisian ataupun pengaplikasiannya? </p>
+        </div>
+    </div>
+
+    <!-- JAWABAN -->
+    <div class="box jawaban">
+        <div class="box-header">Jawaban</div>
+        <div class="box-content">
+            <p>1. Tag HTML adalah penanda dasar berupa kurung sudut (< dan >) yang berfungsi mendefinisikan elemen dalam dokumen web, seperti judul, paragraf, atau gambar </p>
+            <p>2. Tag umumnya terdiri dari pasangan tag pembuka (nama) untuk memulai elemen dan tag penutup (nama) dengan garis miring untuk mengakhirinya. Tidak semua tag memiliki penutup 
+            beberapa tag (void elements) seperti br atau img tidak membutuhkannya. </p>
+            <p>3. Elemen HTML adalah komponen dasar yang menyusun dokumen HTML, yang terdiri dari tag pembuka, isi konten, dan tag penutup </p>
+            <p>4. Tagname adalah bagian yang diapit oleh kurung sudut yang menandai awal tagname dan akhir tagname dari elemen.
+            Attribute adalah informasi tambahan yang ditempatkan di dalam tag pembuka untuk memberikan instruksi khusus atau properti tambahan, seperti warna, tautan, atau pengidentifikasi unik 
+            Content adalah isi atau teks yang berada di antara tag pembuka dan tag penutup. </p>
+            <p>5. Elemen dalam HTML dapat ditumpuk (nested), artinya satu elemen bisa berada di dalam elemen lainnya.
+            Namun, penulisan nesting harus dilakukan dengan benar, yaitu setiap elemen harus ditutup sesuai urutan pembukaannya </p>
+            <p>6. Anchor (jangkar) dalam konteks website dan SEO adalah elemen HTML yang digunakan untuk membuat hyperlink (tautan) pada teks atau gambar yang dapat diklik </p>
+            <p>7. Agar anchor dapat berfungsi, ada dua hal penting yaitu pendefinisian dan pengaplikasian. Dari sisi pendefinisian, anchor biasanya menggunakan atribut href (hypertext reference) untuk menentukan tujuan link </p>
+        </div>
+    </div>
+
+    <hr>
+
+<!-- FORM DATA DIRI -->
+<div class="box form-box">
+    <div class="box-header">Form Data Diri</div>
+    <div class="box-content">
+
+        <form action="submit.html">
+            <table>
+                <tr>
+                    <td>Nama</td>
+                    <td><input type="text" name="nama" required></td>
+                </tr>
+                <tr>
+                    <td>NIM</td>
+                    <td><input type="text" name="nim" maxlength="9" required></td>
+                </tr>
+                <tr>
+                    <td>Tanggal</td>
+                    <td><input type="date" required></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <button class="btn" type="submit">Submit</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
